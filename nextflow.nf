@@ -44,7 +44,7 @@ input:
 output:
  path "${name}.rmats"  ,emit:g_2_rmats00_g_5 
 
-container 'quay.io/viascientific/rmats:1.0.0'
+container 'quay.io/ummsbiocore/rmats:1.0.0'
 
 
 script:
@@ -111,7 +111,7 @@ input:
 output:
  path "*"  ,emit:g_9_directory00 
 
-container 'quay.io/viascientific/rmats:1.0.0'
+container 'quay.io/ummsbiocore/rmats:1.0.0'
 
 script:
 
